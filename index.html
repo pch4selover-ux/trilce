@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boleta de Notas | TRILCE</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">TRILCE</h1>
+    <nav aria-label="Menú de usuario" class="user-menu">
+      <ul>
+        <li><a href="#">¿Necesitas ayuda?</a></li>
+        <li><a href="#">Aplicaciones</a></li>
+        <li><a href="#">Noticias</a></li>
+        <li><a href="#">Nueva Ventana</a></li>
+      </ul>
+      <div class="usuario">
+        <span>PETER JUNIOR CHANCASHU</span>
+        <i class="icon-user" aria-hidden="true"></i>
+      </div>
+    </nav>
+  </header>
+
+  <nav aria-label="Navegación principal" class="main-nav">
+    <ul>
+      <li><a href="#">Página personal</a></li>
+      <li><a href="#">Mis asignaturas</a></li>
+      <li><a href="#">Matrícula en línea</a></li>
+      <li><a href="#">Servicios Varios</a></li>
+      <li><a href="#">Trámites</a></li>
+      <li><a href="#">Pagos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Sección de impresión -->
+    <section class="print-header" aria-labelledby="print-header-title">
+      <h2 id="print-header-title" class="visually-hidden">Encabezado de impresión</h2>
+      <form class="selectors" aria-label="Filtros de impresión">
+        <div class="selector">
+          <label for="campus">Campus:</label>
+          <select id="campus" name="campus">
+            <option>UCV CAMPUS LIMA ESTE: SAN JUAN</option>
+          </select>
+        </div>
+        <div class="selector">
+          <label for="periodo">Periodo:</label>
+          <select id="periodo" name="periodo">
+            <option>202501</option>
+          </select>
+        </div>
+      </form>
+      <table class="info-table">
+        <thead>
+          <tr>
+            <th scope="col">Nombre</th>
+            <th scope="col">Código<br>Interno</th>
+            <th scope="col">Escuela</th>
+            <th scope="col">Filial</th>
+            <th scope="col">Periodo</th>
+            <th scope="col">Fecha Impresión</th>
+            <th scope="col">Imprimir</th>
+            <th scope="col"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CHANCAS HUAYTAN, PETER JUNIOR</td>
+            <td>7002811036</td>
+            <td>Ingeniería Industrial</td>
+            <td>UCV Campus Lima Este</td>
+            <td>202501</td>
+            <td>Martes, 15 de Julio de 2025</td>
+            <td><input type="checkbox" checked aria-label="Incluir fecha de impresión" /></td>
+            <td>
+              <button type="button" class="btn-print" aria-label="Imprimir boleta">
+                <img src="../assets/print-icon.png" alt="" />
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Migas de pan -->
+    <nav aria-label="Migas de pan" class="breadcrumbs">
+      <ol>
+        <li><a href="#">Campus</a></li>
+        <li><a href="#">Mis asignaturas</a></li>
+        <li aria-current="page">Boleta de notas</li>
+      </ol>
+    </nav>
+
+    <!-- Tabla de notas -->
+    <section class="grades" aria-labelledby="grades-title">
+      <h2 id="grades-title">Asignaturas Obligatorias</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Créditos</th>
+              <th scope="col">Docente</th>
+              <th scope="col">Sección</th>
+              <th scope="col">Vez</th>
+              <th scope="col">Ciclo</th>
+              <th scope="col">Asignatura</th>
+              <th scope="col">Nota 1</th>
+              <th scope="col">Nota 2</th>
+              <th scope="col">Nota 3</th>
+              <th scope="col">Promedio</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Ejemplo de fila -->
+            <tr>
+              <td>VPDG406</td>
+              <td>1.0</td>
+              <td>HUARI DIESTRA, MILUSKA JANETH</td>
+              <td>B4</td>
+              <td>1</td>
+              <td>4</td>
+              <td>Actividades Integradoras II</td>
+              <td>13.2</td>
+              <td>15.7</td>
+              <td>14.3</td>
+              <td>14.4</td>
+              <td class="aprobado">Aprobado</td>
+            </tr>
+            <!-- Repite para las demás 9 filas... -->
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="electivas-title">Asignaturas Electivas</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Créditos</th>
+              <th scope="col">Docente</th>
+              <th scope="col">Sección</th>
+              <th scope="col">Vez</th>
+              <th scope="col">Ciclo</th>
+              <th scope="col">Asignatura</th>
+              <th scope="col">Nota 1</th>
+              <th scope="col">Nota 2</th>
+              <th scope="col">Nota 3</th>
+              <th scope="col">Promedio</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>GPDGX10</td>
+              <td>3.5</td>
+              <td>ALDAZABAL CUSQUI, ALLISON JUDISSE</td>
+              <td>A2</td>
+              <td>1</td>
+              <td>1</td>
+              <td>Plan de Negocios</td>
+              <td>15.5</td>
+              <td>13.0</td>
+              <td>16.0</td>
+              <td>14.8</td>
+              <td class="aprobado">Aprobado</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

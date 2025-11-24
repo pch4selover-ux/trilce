@@ -1,0 +1,506 @@
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+/* Tipografía y fondo general */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* Barra superior */
+.topbar {
+  background: #fff;
+  border-bottom: 2px solid #e60000;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 20px;
+  align-items: center;
+}
+.topbar .logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #005087;
+}
+.topbar .user‑menu a {
+  margin-right: 16px;
+  text-decoration: none;
+  color: #005087;
+  font-size: 14px;
+}
+.topbar .usuario {
+  font-size: 14px;
+  color: #005087;
+}
+.icon-user::before { content: "👤"; }
+
+/* Menú azul principal */
+.main-nav {
+  background: #005087;
+}
+.main-nav ul {
+  display: flex;
+  list-style: none;
+}
+.main-nav li {
+  margin: 0 12px;
+}
+.main-nav a {
+  display: block;
+  padding: 10px 0;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  padding: 12px 20px;
+  background: #e8f1fb;
+  font-size: 13px;
+}
+
+/* Sección de notas */
+.grades {
+  padding: 20px;
+}
+.grades h2 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #005087;
+}
+
+/* Estilos de tabla */
+.table-wrap { overflow-x:auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+th, td {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  text-align: center;
+}
+th {
+  background: #d6e6f7;
+  font-weight: bold;
+  color: #005087;
+}
+tr:nth-child(even) { background: #fafafa; }
+tr:hover { background: #f1f1f1; }
+
+/* Estados */
+.aprobado { color: green; font-weight: bold; }
+.desaprobado { color: red; font-weight: bold; }
+.inhabilitado { color: gray; font-weight: bold; }
+
+/* Título de electivas */
+.electivas-title {
+  margin-top: 20px;
+  background: #d6e6f7;
+  padding: 6px 12px;
+  font-size: 15px;
+  color: #005087;
+}
+/* Alinear a la izquierda columnas Docente y Asignatura */
+td:nth-child(3),
+td:nth-child(7) {
+  text-align: left;
+}
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header general */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 2px solid #e30613; /* línea roja */
+  padding: 0 20px;
+  height: 60px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Grupo izquierdo: logo + nav */
+.left-group {
+  display: flex;
+  align-items: center;
+}
+
+/* Logo */
+.logo img {
+  height: 32px;
+
+}
+
+/* Menú principal */
+.main-nav {
+  display: flex;
+  margin-left: 30px;
+}
+.main-nav a {
+  display: flex;
+  align-items: center;
+  margin-right: 25px;
+  text-decoration: none;
+  color: #333;
+  position: relative;
+}
+.main-nav a:hover {
+  color: #e30613;
+}
+.main-nav .chevron {
+  font-size: 10px;
+  margin-left: 4px;
+}
+
+/* Grupo derecho: iconos + usuario */
+.right-group {
+  display: flex;
+  align-items: center;
+}
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 15px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.icon-btn:hover {
+  background: #f5f5f5;
+  color: #e30613;
+}
+
+/* Datos de usuario */
+.user {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.1;
+}
+.user span {
+  color: #333;
+}
+.user .username {
+  font-weight: bold;
+}
+.user .chevron {
+  font-size: 10px;
+  margin-left: 4px;
+}
+/* Asegúrate de que la tabla no tenga bordes colapsados verticales */
+table {
+  border-collapse: separate;
+  border-spacing: 0; /* elimina espacios entre celdas */
+}
+
+/* Th y Td sin líneas verticales: solo borde inferior */
+th, td {
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  border-bottom: 1px solid #ddd; /* línea horizontal */
+  padding: 8px 12px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Opcional: refuerza que los bordes verticales no aparezcan */
+.table-wrap table tr th,
+.table-wrap table tr td {
+  border-left: none !important;
+  border-right: none !important;
+}
+/* Tablas de impresión y de notas con bordes curvos */
+.info-table,
+.grades .table-wrap table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+///////////////////////////////////////////
+/* Reset mínimo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* === BARRA SUPERIOR === */
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 0 20px;
+  height: 60px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Logo */
+.top-header .logo img {
+  height: 32px;
+}
+
+/* Iconos de ayuda, apps, noticias, etc. */
+.top-header .th-right {
+  display: flex;
+  align-items: center;
+}
+.top-header .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 15px;
+  font-size: 16px;
+  color: #333333;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.top-header .icon:hover {
+  background-color: #f5f5f5;
+  color: #e30613;
+}
+
+/* Información del usuario */
+.top-header .user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.1;
+}
+.top-header .user-info .name {
+  font-size: 12px;
+  color: #333333;
+}
+.top-header .user-info .username {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333333;
+}
+.top-header .chevron {
+  font-size: 10px;
+  margin-left: 4px;
+}
+
+/* === LÍNEA ROJA SEPARADORA === */
+.divider {
+  height: 3px;
+  background-color: #e30613;
+}
+
+
+.sub-header a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 30px;
+  display: flex;
+  align-items: center;
+}
+.sub-header a:hover {
+  text-decoration: underline;
+}
+.sub-header .chevron {
+  font-size: 10px;
+  margin-left: 4px;
+}
+
+/* === ÁREA DE CONTENIDO === */
+.content {
+  padding: 15px 20px;
+  background-color: #e8f1fb;  /* azul muy claro */
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+.credit-sum {
+  display: flex;
+  width: 100%;             /* ocupa todo el ancho del contenedor */
+  max-width: 600px;        /* opcional: limita un poco el ancho */
+  margin: 20px 0;          /* espacio arriba/abajo */
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Celda izquierda: texto “Suma de Créditos” */
+.cs-label {
+  background-color: #b0b0b0;              /* gris medio */
+  color: #333;
+  padding: 10px 16px;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+/* Celda derecha: valor numérico */
+.cs-value {
+  background-color: #e0e0e0;              /* gris claro */
+  color: #333;
+  padding: 10px 16px;
+  margin-left: auto;                      /* empuja al extremo derecho */
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Barra superior */
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+.topbar .logo img {
+  height: 30px;
+}
+
+.topbar .actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.topbar .actions a {
+  color: #333;
+  text-decoration: none;
+}
+
+.topbar .actions a:hover {
+  text-decoration: underline;
+}
+
+.topbar .user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Navegación principal */
+nav.main-nav {
+  background: #003366;
+}
+
+nav.main-nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav.main-nav > ul > li > a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav.main-nav li:hover > a {
+  background: #002244;
+}
+
+/* Breadcrumb y filtros */
+.breadcrumb-container {
+  background: #fff;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #003366;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.filters select {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Tabla de datos */
+.table-container {
+  overflow-x: auto;
+  background: #fff;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #003366;
+  color: #fff;
+}
+
+th, td {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+tbody tr:hover {
+  background: #f0f8ff;
+}
+
+/* Botón e checkbox */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button i {
+  font-size: 1.2rem;
+}
+
+input[type=checkbox] {
+  transform: scale(1.2);
+}
